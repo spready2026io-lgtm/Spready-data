@@ -1,5 +1,5 @@
 {
-  "scanTimestamp": "2026-11-28T05:34:57.729Z",
+  "scanTimestamp": "2026-11-29T05:35:07.189Z",
   "brokers": {
     "ig-world": {
       "status": "ok",
@@ -267,7 +267,7 @@
           "unit": "USD"
         },
         "BTC/USD": {
-          "value": 23.88,
+          "value": 23.75,
           "unit": "USD"
         }
       }
