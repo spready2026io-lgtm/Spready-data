@@ -1,5 +1,5 @@
 {
-  "scanTimestamp": "2026-11-30T05:34:54.927Z",
+  "scanTimestamp": "2026-12-01T05:34:58.921Z",
   "brokers": {
     "ig-world": {
       "status": "ok",
@@ -83,35 +83,35 @@
       "status": "ok",
       "spreads": {
         "EUR/USD": {
-          "value": 0.97,
+          "value": 0.98,
           "unit": "pips"
         },
         "GBP/USD": {
-          "value": 1.47,
+          "value": 1.48,
           "unit": "pips"
         },
         "XAU/USD": {
-          "value": 0.41,
+          "value": 0.43,
           "unit": "USD"
         },
         "BTC/USD": {
-          "value": 44.43,
+          "value": 43.16,
           "unit": "USD"
         },
         "WTI/USD": {
-          "value": 3.98,
+          "value": 4.18,
           "unit": "pts"
         },
         "US500": {
-          "value": 0.38,
+          "value": 0.41,
           "unit": "pts"
         },
         "GER40": {
-          "value": 3.33,
+          "value": 3.42,
           "unit": "pts"
         },
         "USD/JPY": {
-          "value": 1,
+          "value": 0.94,
           "unit": "pips"
         },
         "AUD/USD": {
@@ -119,72 +119,11 @@
           "unit": "pips"
         },
         "EUR/JPY": {
-          "value": 2.59,
+          "value": 2.56,
           "unit": "pips"
         },
         "UK100": {
-          "value": 1.85,
-          "unit": "pts"
-        }
-      }
-    },
-    "thinkmarkets": {
-      "status": "ok",
-      "spreads": {
-        "EUR/USD": {
-          "value": 0.8,
-          "unit": "pips"
-        },
-        "USD/JPY": {
-          "value": 1,
-          "unit": "pips"
-        },
-        "GBP/USD": {
-          "value": 0.8,
-          "unit": "pips"
-        },
-        "AUD/USD": {
-          "value": 0.8,
-          "unit": "pips"
-        },
-        "EUR/JPY": {
-          "value": 0.8,
-          "unit": "pips"
-        },
-        "GER40": {
-          "value": 0.7,
-          "unit": "pts"
-        },
-        "NAS100": {
-          "value": 0.8,
-          "unit": "pts"
-        },
-        "WTI/USD": {
-          "value": 2,
-          "unit": "pts"
-        },
-        "BTC/USD": {
-          "value": 30,
-          "unit": "USD"
-        },
-        "XAU/USD": {
-          "value": 0.19,
-          "unit": "USD"
-        },
-        "US30": {
-          "value": 1.5,
-          "unit": "pts"
-        },
-        "US500": {
-          "value": 0.4,
-          "unit": "pts"
-        },
-        "UK100": {
-          "value": 0.9,
-          "unit": "pts"
-        },
-        "ASX200": {
-          "value": 1.2,
+          "value": 1.84,
           "unit": "pts"
         }
       }
@@ -201,11 +140,11 @@
           "unit": "pips"
         },
         "GBP/USD": {
-          "value": 0.2,
+          "value": 0.1,
           "unit": "pips"
         },
         "AUD/USD": {
-          "value": 0.2,
+          "value": 0.1,
           "unit": "pips"
         },
         "EUR/JPY": {
@@ -221,7 +160,7 @@
           "unit": "pts"
         },
         "BRENT/USD": {
-          "value": 3.4,
+          "value": 3.5,
           "unit": "pts"
         },
         "NAS100": {
@@ -229,11 +168,11 @@
           "unit": "pts"
         },
         "US30": {
-          "value": 2.1,
+          "value": 2,
           "unit": "pts"
         },
         "GER40": {
-          "value": 5.5,
+          "value": 7.5,
           "unit": "pts"
         },
         "US500": {
@@ -383,7 +322,7 @@
           "unit": "USD"
         },
         "BTC/USD": {
-          "value": 24.03,
+          "value": 24.17,
           "unit": "USD"
         }
       }
@@ -527,15 +466,15 @@
           "unit": "pips"
         },
         "EUR/USD": {
-          "value": 1.2,
+          "value": 1.3,
           "unit": "pips"
         },
         "GBP/USD": {
-          "value": 1.6,
+          "value": 1.5,
           "unit": "pips"
         },
         "USD/JPY": {
-          "value": 1.4,
+          "value": 1.6,
           "unit": "pips"
         },
         "XAU/USD": {
@@ -543,7 +482,7 @@
           "unit": "USD"
         },
         "GER40": {
-          "value": 2.3,
+          "value": 3.3,
           "unit": "pts"
         },
         "US500": {
@@ -551,7 +490,7 @@
           "unit": "pts"
         },
         "NAS100": {
-          "value": 1.95,
+          "value": 2.45,
           "unit": "pts"
         },
         "US30": {
@@ -559,11 +498,11 @@
           "unit": "pts"
         },
         "WTI/USD": {
-          "value": 4.6,
+          "value": 3.6,
           "unit": "pts"
         },
         "EUR/JPY": {
-          "value": 2.5,
+          "value": 2.6,
           "unit": "pips"
         },
         "UK100": {
