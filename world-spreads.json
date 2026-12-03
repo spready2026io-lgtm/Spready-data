@@ -1,5 +1,5 @@
 {
-  "scanTimestamp": "2026-12-02T05:34:57.691Z",
+  "scanTimestamp": "2026-12-03T05:34:59.698Z",
   "brokers": {
     "ig-world": {
       "status": "ok",
@@ -132,19 +132,19 @@
       "status": "ok",
       "spreads": {
         "EUR/USD": {
-          "value": 0.1,
+          "value": 0.2,
           "unit": "pips"
         },
         "USD/JPY": {
-          "value": 0.2,
-          "unit": "pips"
-        },
-        "GBP/USD": {
           "value": 0.1,
           "unit": "pips"
         },
-        "AUD/USD": {
+        "GBP/USD": {
           "value": 0.2,
+          "unit": "pips"
+        },
+        "AUD/USD": {
+          "value": 0.1,
           "unit": "pips"
         },
         "EUR/JPY": {
@@ -168,7 +168,7 @@
           "unit": "pts"
         },
         "US30": {
-          "value": 2.1,
+          "value": 2,
           "unit": "pts"
         },
         "GER40": {
@@ -184,7 +184,7 @@
           "unit": "pts"
         },
         "ASX200": {
-          "value": 1.6,
+          "value": 9.2,
           "unit": "pts"
         },
         "BTC/USD": {
@@ -315,17 +315,8 @@
       }
     },
     "avatrade-world": {
-      "status": "ok",
-      "spreads": {
-        "XAU/USD": {
-          "value": 0.34,
-          "unit": "USD"
-        },
-        "BTC/USD": {
-          "value": 23.99,
-          "unit": "USD"
-        }
-      }
+      "status": "empty",
+      "spreads": {}
     },
     "ic-markets-world": {
       "status": "ok",
@@ -412,17 +403,17 @@
           "basis": "min"
         },
         "XAU/USD": {
-          "value": 0.15,
+          "value": 0.2,
           "unit": "USD",
           "basis": "min"
         },
         "BRENT/USD": {
-          "value": 2.2,
+          "value": 5,
           "unit": "pts",
           "basis": "min"
         },
         "WTI/USD": {
-          "value": 2,
+          "value": 5,
           "unit": "pts",
           "basis": "min"
         },
@@ -442,7 +433,7 @@
           "basis": "min"
         },
         "UK100": {
-          "value": 1,
+          "value": 1.2,
           "unit": "pts",
           "basis": "min"
         },
@@ -452,7 +443,7 @@
           "basis": "min"
         },
         "BTC/USD": {
-          "value": 10,
+          "value": 20,
           "unit": "USD",
           "basis": "min"
         }
