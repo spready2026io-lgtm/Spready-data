@@ -1,5 +1,5 @@
 {
-  "scanTimestamp": "2026-12-03T05:34:59.698Z",
+  "scanTimestamp": "2026-12-04T05:34:59.090Z",
   "brokers": {
     "ig-world": {
       "status": "ok",
@@ -132,11 +132,11 @@
       "status": "ok",
       "spreads": {
         "EUR/USD": {
-          "value": 0.2,
+          "value": 0.1,
           "unit": "pips"
         },
         "USD/JPY": {
-          "value": 0.1,
+          "value": 0.2,
           "unit": "pips"
         },
         "GBP/USD": {
@@ -315,8 +315,17 @@
       }
     },
     "avatrade-world": {
-      "status": "empty",
-      "spreads": {}
+      "status": "ok",
+      "spreads": {
+        "XAU/USD": {
+          "value": 0.34,
+          "unit": "USD"
+        },
+        "BTC/USD": {
+          "value": 20.61,
+          "unit": "USD"
+        }
+      }
     },
     "ic-markets-world": {
       "status": "ok",
@@ -450,8 +459,57 @@
       }
     },
     "swissquote": {
-      "status": "empty",
-      "spreads": {}
+      "status": "ok",
+      "spreads": {
+        "AUD/USD": {
+          "value": 1.2,
+          "unit": "pips"
+        },
+        "EUR/USD": {
+          "value": 1.2,
+          "unit": "pips"
+        },
+        "GBP/USD": {
+          "value": 1.5,
+          "unit": "pips"
+        },
+        "USD/JPY": {
+          "value": 1.5,
+          "unit": "pips"
+        },
+        "XAU/USD": {
+          "value": 0.635,
+          "unit": "USD"
+        },
+        "GER40": {
+          "value": 3.3,
+          "unit": "pts"
+        },
+        "US500": {
+          "value": 0.6,
+          "unit": "pts"
+        },
+        "NAS100": {
+          "value": 2.7,
+          "unit": "pts"
+        },
+        "US30": {
+          "value": 4.5,
+          "unit": "pts"
+        },
+        "WTI/USD": {
+          "value": 4.6,
+          "unit": "pts"
+        },
+        "EUR/JPY": {
+          "value": 2.4,
+          "unit": "pips"
+        },
+        "UK100": {
+          "value": 1.9,
+          "unit": "pts"
+        }
+      }
     },
     "forex-com": {
       "status": "empty",
