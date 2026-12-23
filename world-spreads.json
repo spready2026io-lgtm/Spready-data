@@ -1,5 +1,5 @@
 {
-  "scanTimestamp": "2026-12-22T05:35:07.918Z",
+  "scanTimestamp": "2026-12-23T05:35:09.593Z",
   "brokers": {
     "ig-world": {
       "status": "ok",
@@ -102,6 +102,10 @@
           "value": 0.1,
           "unit": "pips"
         },
+        "USD/JPY": {
+          "value": 0.2,
+          "unit": "pips"
+        },
         "GBP/USD": {
           "value": 0.2,
           "unit": "pips"
@@ -135,7 +139,7 @@
           "unit": "pts"
         },
         "GER40": {
-          "value": 6.3,
+          "value": 6.2,
           "unit": "pts"
         },
         "US500": {
@@ -285,7 +289,7 @@
           "unit": "USD"
         },
         "BTC/USD": {
-          "value": 17.96,
+          "value": 18.8,
           "unit": "USD"
         }
       }
