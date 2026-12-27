@@ -1,9 +1,50 @@
 {
-  "scanTimestamp": "2026-12-26T05:35:08.653Z",
+  "scanTimestamp": "2026-12-27T05:35:11.355Z",
   "brokers": {
     "ig-world": {
       "status": "ok",
-      "spreads": {}
+      "spreads": {
+        "EUR/USD": {
+          "value": 0.6,
+          "unit": "pips",
+          "basis": "min"
+        },
+        "GBP/USD": {
+          "value": 0.9,
+          "unit": "pips",
+          "basis": "min"
+        },
+        "USD/JPY": {
+          "value": 0.7,
+          "unit": "pips",
+          "basis": "min"
+        },
+        "UK100": {
+          "value": 1,
+          "unit": "pts",
+          "basis": "min"
+        },
+        "US500": {
+          "value": 0.4,
+          "unit": "pts",
+          "basis": "min"
+        },
+        "GER40": {
+          "value": 1.4,
+          "unit": "pts",
+          "basis": "min"
+        },
+        "XAU/USD": {
+          "value": 0.3,
+          "unit": "USD",
+          "basis": "min"
+        },
+        "BRENT/USD": {
+          "value": 2.8,
+          "unit": "pts",
+          "basis": "min"
+        }
+      }
     },
     "saxo-world": {
       "status": "ok",
@@ -229,32 +270,12 @@
     "avatrade-world": {
       "status": "ok",
       "spreads": {
-        "EUR/USD": {
-          "value": 0.8,
-          "unit": "pips"
-        },
-        "GBP/USD": {
-          "value": 1.2,
-          "unit": "pips"
-        },
-        "USD/JPY": {
-          "value": 1.3,
-          "unit": "pips"
-        },
-        "EUR/JPY": {
-          "value": 1.8,
-          "unit": "pips"
-        },
-        "AUD/USD": {
-          "value": 0.9,
-          "unit": "pips"
-        },
         "XAU/USD": {
           "value": 0.34,
           "unit": "USD"
         },
         "BTC/USD": {
-          "value": 19.58,
+          "value": 19.69,
           "unit": "USD"
         }
       }
